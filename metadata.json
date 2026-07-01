@@ -1,0 +1,6 @@
+{
+  "name": "TOL Travel Agency",
+  "description": "Your trusted partner for unforgettable journeys and travel experiences. Discover the world — one trip at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
